@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirrorlings</title>
+<meta name="description" content="Mirrorlings – a mirror puzzle game for Android.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg: #f6f4ff; --card: #ffffff; --text: #1d2033; --muted: #5b6080; --accent: #6c5ce7; --line: #e5e3f3; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14152a; --card: #1e2040; --text: #eef0ff; --muted: #a9aed0; --accent: #a99bff; --line: #2e3160; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); padding: 24px 16px; }
+  main { width: 100%; max-width: 440px; background: var(--card); border: 1px solid var(--line); border-radius: 24px;
+         padding: 32px 24px; text-align: center; box-shadow: 0 10px 40px rgba(60, 50, 140, .12); }
+  img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 6px 18px rgba(60, 50, 140, .25); }
+  h1 { margin: 18px 0 6px; font-size: 30px; letter-spacing: .3px; }
+  p { margin: 6px 0; color: var(--muted); line-height: 1.5; }
+  .soon { display: inline-block; margin: 18px 0 6px; padding: 8px 16px; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 600; font-size: 15px; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 22px 0 16px; }
+  a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  small { display: block; margin-top: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <img src="icon.png" alt="Mirrorlings icon">
+  <h1>Mirrorlings</h1>
+  <p>One swipe moves two friends in mirror image.</p>
+  <p lang="el">Ένα swipe κινεί δύο φίλους σαν καθρέφτη.</p>
+  <span class="soon">Coming soon to Google Play · Σύντομα στο Google Play</span>
+  <hr>
+  <p><a href="privacy.html">Privacy Policy · Πολιτική Απορρήτου</a></p>
+  <small>Contact · Επικοινωνία: <a href="mailto:kakosspyridon@gmail.com">kakosspyridon@gmail.com</a></small>
+</main>
+</body>
+</html>
